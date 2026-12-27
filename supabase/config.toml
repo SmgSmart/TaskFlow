@@ -1,0 +1,5 @@
+# Minimal Supabase CLI configuration for automated migrations
+project_id = "taskflow"
+
+[db]
+major_version = 15
