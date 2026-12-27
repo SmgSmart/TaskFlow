@@ -2,6 +2,9 @@
 
 A production-ready, security-hardened to-do list and productivity web application built for the **African Technology Forum (ATF) AI Challenge** warm-up exercise.
 
+- **Live App:** https://taskflow-phi-rose.vercel.app/
+- **Repository:** https://github.com/SmgSmart/TaskFlow
+
 ---
 
 ## 1. Project Overview
